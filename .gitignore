@@ -1,0 +1,23 @@
+node_modules/
+.DS_Store
+
+# Local runtime and temp state
+.runtime/
+.tmp-test-home/
+autonomy/.tmp-test-home/
+.env
+.env.*
+*.local
+logs/
+*.log
+*.pid
+
+# Generated app artifacts
+app/frontend/dist/
+coverage/
+
+# Local server assets and backups
+server/run/
+server/backups/
+server/paperclip.jar
+*.tgz

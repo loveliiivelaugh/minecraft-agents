@@ -1,0 +1,12 @@
+{
+  "name": "minecraft-teammate",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "bot": "bun run src/cli.ts",
+    "daemon": "bun run src/daemon.ts",
+    "test": "bun test",
+    "check": "bun test"
+  }
+}

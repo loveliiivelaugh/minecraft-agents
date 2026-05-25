@@ -1,0 +1,24 @@
+{
+  "name": "minecraft-cli",
+  "version": "0.1.0",
+  "description": "Focused CLI for local Minecraft server and agent workflows",
+  "type": "module",
+  "bin": {
+    "minecraft": "./bin/minecraft.js",
+    "minecraft-cli": "./bin/minecraft.js"
+  },
+  "scripts": {
+    "start": "node ./bin/minecraft.js",
+    "check": "node --check ./bin/minecraft.js && node --check ./src/*.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mineflayer": "^4.37.1",
+    "mineflayer-pathfinder": "^2.4.5"
+  },
+  "license": "MIT"
+}
+

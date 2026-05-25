@@ -1,0 +1,19 @@
+{
+  "name": "backend",
+  "scripts": {
+    "dev": "bun run --hot src/index.ts",
+    "telemetry:demo": "bun run scripts/send-demo-recorder.ts",
+    "telemetry:derive": "bun run scripts/derive-demo-heuristics.ts",
+    "test": "bun test",
+    "test:watch": "bun test --watch"
+  },
+  "dependencies": {
+    "@hono/swagger-ui": "^0.5.3",
+    "@hono/zod-openapi": "^1.2.0",
+    "@scalar/hono-api-reference": "^0.9.30",
+    "hono": "^4.12.20"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}

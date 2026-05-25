@@ -1,0 +1,15 @@
+{
+  "name": "minecraft-agent-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Starter workspace for Minecraft bots and local experiments",
+  "scripts": {
+    "bot": "node src/bot.mjs",
+    "bot:watch": "node --watch src/bot.mjs"
+  },
+  "dependencies": {
+    "mineflayer": "^4.37.1"
+  }
+}
+
