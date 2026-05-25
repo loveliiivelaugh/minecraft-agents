@@ -1,0 +1,14 @@
+title = "minecraft workspace gitleaks config"
+
+[allowlist]
+description = "Ignore generated local-only runtime and dependency paths during source audits"
+paths = [
+  '''^\.runtime/''',
+  '''^\.tmp-test-home/''',
+  '''^autonomy/\.tmp-test-home/''',
+  '''^server/run/''',
+  '''^server/backups/''',
+  '''^server/paperclip\.jar$''',
+  '''(^|/)node_modules/''',
+  '''^app/frontend/dist/''',
+]
